@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Git</title>
+<rect x="22" y="22" width="84" height="84" rx="8" transform="rotate(45 64 64)" fill="#F05033"/>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M47 42v42M47 60h34v26"/>
+<circle cx="47" cy="42" r="7" fill="#fff" stroke="none"/>
+<circle cx="47" cy="84" r="7" fill="#fff" stroke="none"/>
+<circle cx="81" cy="60" r="7" fill="#fff" stroke="none"/>
+<circle cx="81" cy="86" r="7" fill="#fff" stroke="none"/>
+</g></svg>
